@@ -22,7 +22,7 @@ const i18n = {
     en: {
         meta: {
             title: 'Entrol Rongxing - Professional Socks Manufacturer | B2B OEM/ODM',
-            productsTitle: 'Wholesale Custom Socks Manufacturer | OEM/ODM Catalog',
+            productsTitle: 'Custom Socks Wholesale | OEM/ODM Catalog & MOQ | Entrol',
             aboutTitle: 'About Us - Entrol Rongxing | Professional Socks Manufacturer',
             contactTitle: 'Contact Us - Entrol Rongxing | Professional Socks Manufacturer',
             blogTitle: 'Blog - Entrol Rongxing | Industry Insights & Factory Updates'
